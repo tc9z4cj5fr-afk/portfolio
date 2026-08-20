@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Егор Ефанов — ИИ-автоматизация для бизнеса</title>
+<meta name="description" content="Чат-боты, автоматизация таблиц, товары на Kaspi и OZON, нейросети и аудит ИИ-приложений. Костанай, работаю удалённо по Казахстану и СНГ. Оплата — после результата.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Егор Ефанов — ИИ-автоматизация для бизнеса">
+<meta property="og:description" content="Чат-боты, автоматизация, товары на Kaspi/OZON. Живые демо — проверьте до обращения. Оплата после результата.">
+<meta property="og:url" content="https://egor-efanov.github.io/portfolio/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#182430; --muted:#5b6b7a; --paper:#ffffff; --wash:#f2f5f8;
+  --blue:#24568c; --blue-deep:#173a61; --gold:#e3a13c; --gold-soft:#fbf0dc;
+  --line:#dde4ea; --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Onest',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65;font-size:17px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+h1,h2{font-family:'Unbounded','Onest',system-ui,sans-serif;line-height:1.2}
+a{color:var(--blue)}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);background:var(--wash);padding:4px 12px;border-radius:99px;margin-bottom:14px}
+section{padding:64px 0}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16px}
+.btn-solid{background:var(--blue);color:#fff}
+.btn-solid:hover{background:var(--blue-deep)}
+.btn-ghost{border:2px solid var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--blue);color:var(--blue)}
+.btn-tg{background:#2aabee;color:#fff}
+.btn-wa{background:#25d366;color:#fff}
+.btn-tg:hover,.btn-wa:hover{opacity:.88}
+/* hero */
+.hero{padding:70px 0 60px;background:linear-gradient(180deg,var(--wash) 0%,var(--paper) 100%)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(23px,4vw,40px);margin:10px 0 18px}
+.hero h1 em{font-style:normal;color:var(--blue);border-bottom:6px solid var(--gold)}
+.hero p{color:var(--muted);max-width:46ch;margin-bottom:26px}
+.hero .btns{display:flex;gap:12px;flex-wrap:wrap}
+.who{margin-top:26px;font-size:15px;color:var(--muted)}
+.who strong{color:var(--ink)}
+/* chat */
+.chat{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 18px 40px rgba(24,58,97,.10);position:relative}
+.chat-badge{position:absolute;top:-11px;right:16px;background:var(--gold-soft);color:#8a5a10;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 10px;border-radius:99px;border:1px solid var(--gold)}
+.chat-head{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:14px}
+.chat-head .dot{width:36px;height:36px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.chat-head small{display:block;color:#3aa76d;font-weight:500}
+.msg{max-width:88%;padding:10px 14px;border-radius:14px;font-size:15px;margin-bottom:10px}
+.msg.in{background:var(--wash);border-bottom-left-radius:4px}
+.msg.out{background:var(--gold-soft);margin-left:auto;border-bottom-right-radius:4px}
+.msg.note{max-width:100%;background:#eef7f0;border:1px dashed #9ecdb0;font-size:14px;color:#22623d}
+.chat.play .msg{opacity:0;transform:translateY(6px);animation:pop .5s forwards}
+.chat.play .msg:nth-child(3){animation-delay:.2s}.chat.play .msg:nth-child(4){animation-delay:.8s}.chat.play .msg:nth-child(5){animation-delay:1.4s}.chat.play .msg:nth-child(6){animation-delay:2.0s}.chat.play .msg:nth-child(7){animation-delay:2.6s}.chat.play .msg:nth-child(8){animation-delay:3.2s}
+@keyframes pop{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.chat.play .msg{animation:none;opacity:1;transform:none}}
+/* services */
+.grid{display:grid;gap:18px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{font-size:15px;color:var(--muted)}
+.svc{border-top:4px solid var(--gold);display:flex;flex-direction:column}
+.price{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font-size:15px;font-weight:700;color:var(--blue)}
+.price small{display:block;font-weight:400;color:var(--muted);font-size:13px}
+.banner{margin-top:26px;background:var(--wash);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.banner p{margin:0;font-size:16px}
+/* projects */
+.projects{background:var(--wash)}
+.proj{display:flex;flex-direction:column;gap:10px}
+.proj .tag{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:99px}
+.tag.live{background:#e3f2e8;color:#1e6a3c}
+.tag.doc{background:var(--gold-soft);color:#8a5a10}
+.tag.priv{background:#e8edf3;color:#40536b}
+.proj .btn{margin-top:auto;align-self:flex-start;font-size:15px;padding:9px 16px}
+.g2{grid-template-columns:repeat(2,1fr)}
+/* steps */
+.steps{counter-reset:s}
+.step{display:flex;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.step:last-child{border-bottom:none}
+.step::before{counter-increment:s;content:counter(s);flex:none;width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;font-family:'Unbounded','Onest',system-ui,sans-serif;font-size:15px;display:flex;align-items:center;justify-content:center}
+.step h3{font-size:17px}
+.step p{color:var(--muted);font-size:15px}
+.step.pay{background:var(--gold-soft);border-radius:var(--radius);padding:18px;border-bottom:none}
+.step.pay p{color:#5c4413}
+/* about */
+.about{display:flex;gap:26px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.about img{width:132px;height:132px;border-radius:50%;object-fit:cover;flex:none;border:4px solid var(--gold-soft)}
+.about p{color:var(--muted);font-size:16px;margin-bottom:10px}
+.about p:last-child{margin-bottom:0}
+.about strong{color:var(--ink)}
+/* footer */
+footer{background:var(--blue-deep);color:#cfdcea;padding:56px 0;text-align:center}
+footer h2{color:#fff;font-size:24px;margin-bottom:12px}
+.contact-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+footer .mailtext{display:block;margin-top:18px;font-size:16px;color:#fff;user-select:all}
+footer small{display:block;margin-top:26px;opacity:.7}
+h2.sec{font-size:clamp(21px,3vw,28px);margin-bottom:26px}
+@media (max-width:820px){
+  .hero .wrap{grid-template-columns:1fr}
+  .g3,.g2{grid-template-columns:1fr}
+  section{padding:44px 0}
+  .about{flex-direction:column;align-items:center;text-align:left}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">ИИ-автоматизация для бизнеса</span>
+      <h1>Рутину делают роботы. <em>Вы занимаетесь делом.</em></h1>
+      <p>Настраиваю чат-ботов, умные таблицы и нейросети, которые берут на себя заявки, отчёты и переписку с клиентами — 24 часа в сутки, без выходных, и ни одна заявка не теряется.</p>
+      <div class="btns">
+        <a class="btn btn-solid" href="#projects">Потрогать живые демо</a>
+        <a class="btn btn-ghost" href="#contact">Написать мне</a>
+      </div>
+      <p class="who"><strong>Егор Ефанов</strong> · Костанай, Казахстан · работаю удалённо по Казахстану и СНГ</p>
+    </div>
+    <div class="chat" id="chatdemo" aria-label="Пример диалога клиента с ботом (демонстрация)">
+      <span class="chat-badge">Демо-диалог</span>
+      <div class="chat-head">
+        <div class="dot">Б</div>
+        <div><strong>Бот салона красоты</strong><small>онлайн · отвечает мгновенно</small></div>
+      </div>
+      <div class="msg in">Сколько стоит маникюр с покрытием?</div>
+      <div class="msg out">7 000 ₸, займёт полтора часа. Записать вас? 📝</div>
+      <div class="msg in">Да, на понедельник, 14:00</div>
+      <div class="msg out">Свободно! Подскажите имя и телефон для записи.</div>
+      <div class="msg in">Анна, +7 701 555 12 34</div>
+      <div class="msg note">🔔 Владельцу: новая запись — маникюр, пн 14:00, Анна, +7 701 555 12 34</div>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <span class="eyebrow">Услуги и цены</span>
+    <h2 class="sec">Что я делаю и сколько это стоит</h2>
+    <div class="grid g3">
+      <div class="card svc"><h3>Чат-боты для Telegram и WhatsApp</h3><p>Приём заявок, ответы на частые вопросы, запись клиентов, уведомления владельцу. Бот работает круглосуточно.</p><span class="price">автоответчик — от 40 000 ₸<small>с записью клиентов — от 80 000 ₸ · до недели</small></span></div>
+      <div class="card svc"><h3>Товары на Kaspi, OZON, Wildberries</h3><p>Карточки, описания и характеристики для сотен товаров сразу — вместо недель ручной работы.</p><span class="price">от 40 000 ₸ за партию<small>срок — по объёму, скажу сразу</small></span></div>
+      <div class="card svc"><h3>Автоматизация таблиц и рутины</h3><p>Google Таблицы и Excel, которые сами считают, сверяют и рассылают отчёты. Связки между сервисами без ручного копирования.</p><span class="price">от 30 000 ₸<small>2–5 дней</small></span></div>
+      <div class="card svc"><h3>Сбор цен и товаров с сайтов в таблицу</h3><p>Цены конкурентов, каталоги, базы организаций — аккуратно собранные в удобную таблицу.</p><span class="price">от 30 000 ₸<small>2–4 дня</small></span></div>
+      <div class="card svc"><h3>Нейросети в бизнесе</h3><p>Обработка входящих заявок, тексты и описания товаров, разбор писем, аналитика по клиентам и продажам.</p><span class="price">цена по задаче<small>скажу до старта, после бесплатного обсуждения</small></span></div>
+      <div class="card svc"><h3>Аудит безопасности ИИ-приложений</h3><p>Проверка приложения, собранного с помощью нейросетей, по чек-листу из 50 пунктов: утечки ключей, права доступа, открытые базы. Отчёт простыми словами. Не заменяет сертифицированный пентест.</p><span class="price">60 000 ₸ фикс<small>2–3 дня</small></span></div>
+    </div>
+    <div class="banner">
+      <p><strong>Не нашли свою задачу?</strong> Опишите её своими словами — я разберусь, скажу, решается ли она и за сколько. Это бесплатно.</p>
+      <a class="btn btn-solid" href="#contact">Описать задачу</a>
+    </div>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <div class="wrap">
+    <span class="eyebrow">Портфолио</span>
+    <h2 class="sec">Проекты, которые можно потрогать</h2>
+    <div class="grid g2">
+      <div class="card proj">
+        <span class="tag live">Живое демо</span>
+        <h3>Интернет-магазин с витриной и админкой</h3>
+        <p>Витрина открывается прямо в браузере: каталог, карточки товаров, панель управления. Сейчас делаю для этого магазина Telegram-версию с корзиной.</p>
+        <a class="btn btn-solid" href="https://egor-efanov.github.io/magazin-veka/?demo=1" target="_blank" rel="noopener">Открыть сайт</a>
+      </div>
+      <div class="card proj">
+        <span class="tag live">Живое демо</span>
+        <h3>Мини-приложение для Telegram</h3>
+        <p>Приложение-менеджер, которое открывается внутри Telegram: каталог, заказы, удобный интерфейс с телефона. В демо — тестовые данные.</p>
+        <a class="btn btn-solid" href="https://egor-efanov.github.io/pp-manager/02_MiniApp_Telegramm.html" target="_blank" rel="noopener">Открыть демо</a>
+      </div>
+      <div class="card proj">
+        <span class="tag doc">Пример отчёта</span>
+        <h3>Аудит безопасности ИИ-приложения</h3>
+        <p>Образец итогового отчёта: что найдено, чем грозит простыми словами, как чинить и в каком порядке. 6 страниц, PDF. Приложение в примере — вымышленное.</p>
+        <a class="btn btn-solid" href="files/otchet-audit-primer.pdf" target="_blank" rel="noopener">Посмотреть отчёт (PDF)</a>
+      </div>
+      <div class="card proj">
+        <span class="tag priv">По запросу</span>
+        <h3>ИИ-бот салона красоты</h3>
+        <p>Бот-администратор: отвечает на вопросы об услугах и ценах, записывает клиентов, шлёт владельцу уведомления. Пример диалога — в шапке этой страницы, живого бота покажу по запросу в Telegram.</p>
+      </div>
+      <div class="card proj">
+        <span class="tag priv">По запросу</span>
+        <h3>Бот семейного бюджета</h3>
+        <p>Telegram-бот учёта расходов: пишете «такси 1500» — запись сама попадает в Google Таблицу с категорией и датой.</p>
+      </div>
+      <div class="card proj">
+        <span class="tag priv">В работе</span>
+        <h3>Сейчас делаю</h3>
+        <p>Автоматизация карточек товаров для OZON · Telegram-версия магазина изделий из камня. Ваш проект может быть следующим.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <span class="eyebrow">Порядок работы</span>
+    <h2 class="sec">Как идёт работа и когда вы платите</h2>
+    <div class="steps">
+      <div class="step"><div><h3>Обсуждаем задачу — бесплатно</h3><p>Вы описываете проблему своими словами. Я задаю вопросы и честно говорю, решается ли она и за сколько.</p></div></div>
+      <div class="step"><div><h3>Фиксируем задание и цену</h3><p>Понятное описание работы и стоимость — до старта. Никаких «доплат по ходу».</p></div></div>
+      <div class="step"><div><h3>Делаю и показываю</h3><p>Промежуточный результат вы видите и пробуете сами. Дорабатываю по вашим замечаниям.</p></div></div>
+      <div class="step pay"><div><h3>Оплата — после результата</h3><p>Предоплаты не беру: сначала вы видите работающее решение, потом платите. На freelance.kz работаю через безопасную сделку — деньги у биржи, пока вы не примете работу.</p></div></div>
+      <div class="step"><div><h3>Сдаю и остаюсь на связи</h3><p>Работающее решение с простой инструкцией на человеческом языке. Если срок сдвигается — предупреждаю заранее, а не в день сдачи.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <span class="eyebrow">Кто я</span>
+    <h2 class="sec">Пара слов о себе честно</h2>
+    <div class="about">
+      <img src="img/egor.png" alt="Егор Ефанов" width="132" height="132">
+      <div>
+        <p>Я <strong>Егор Ефанов</strong>, живу в Костанае. Автоматизацию делаю в связке с современными ИИ-инструментами: они помогают писать код быстро, а я отвечаю за то, чтобы решение реально работало у вас, — за постановку задачи, проверку, сроки и объяснения на человеческом языке.</p>
+        <p>На бирже я недавно, отзывов пока нет — поэтому доверие заменяю проверяемыми вещами: <strong>все демо на этой странице открываются прямо сейчас</strong>, оплата — только после того, как вы увидели работающий результат, а первые заказы делаю особенно тщательно.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Опишите задачу — остальное я уточню сам</h2>
+    <p>Небольшие задачи — обычно 2–5 дней. Отвечаю быстро.</p>
+    <div class="contact-btns">
+      <a class="btn btn-tg" href="https://t.me/good_bizz">Написать в Telegram</a>
+      <a class="btn btn-wa" href="https://wa.me/84764061340">Написать в WhatsApp</a>
+    </div>
+    <span class="mailtext">Почта: mail21101010@gmail.com</span>
+    <small>Егор Ефанов · Костанай, Казахстан · чат-боты, автоматизация, нейросети</small>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var chat=document.getElementById('chatdemo');
+  if(!('IntersectionObserver' in window)){chat.classList.add('play');return;}
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){chat.classList.add('play');io.disconnect();}});
+  },{threshold:.4});
+  io.observe(chat);
+})();
+</script>
+
+</body>
+</html>
